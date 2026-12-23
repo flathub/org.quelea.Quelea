@@ -1,7 +1,7 @@
 id: org.quelea.Quelea
 
 runtime: org.freedesktop.Platform
-runtime-version: '25.08'
+runtime-version: '26.08'
 
 sdk: org.freedesktop.Sdk
 
@@ -53,13 +53,13 @@ modules:
       - cp -a ./ /app/
     sources:
       - type: archive
-        url: https://github.com/quelea-projection/Quelea/releases/download/v2027.0/quelea-2027.0-java-app.tar.gz
-        sha256: b900f99881bf2f4c6d432e71fbd35cc960d62fec9086ba44db0f44d6ccb83068
+        url: https://github.com/quelea-projection/Quelea/releases/download/v2027.1-beta-1/quelea-2027.1-beta-java-app.tar.gz
+        sha256: 40ae28dfd82e616fac3b4142a1baeccdf193310ee9399b9780170438ed0b0e13
         strip-components: 1
 
       - type: file
-        url: https://raw.githubusercontent.com/quelea-projection/Quelea/b8219e44af6c2bdca240d45e12b05cfaaaf8a92d/flatpak/org.quelea.Quelea.metainfo.xml
-        sha256: 49d3be4b7baae66391405b6f24ea4018090c18e6544bfc43356e38a281f242cc
+        url: https://raw.githubusercontent.com/quelea-projection/Quelea/a921571b25bd91558ff984a4e0cbb85901d139ca/flatpak/org.quelea.Quelea.metainfo.xml
+        sha256: dfd6d81ad6b5dc892f2e7fb5d33ba00bcdda663d866998d51c36cdb23a9d8790
         
       - type: file
         url: https://raw.githubusercontent.com/quelea-projection/Quelea/5d299d3658b38bc311e9e92e893c36cf7d797cf2/flatpak/org.quelea.Quelea.desktop
