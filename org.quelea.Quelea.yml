@@ -58,8 +58,8 @@ modules:
         strip-components: 1
 
       - type: file
-        url: https://raw.githubusercontent.com/ebbez/quelea/5a73385263ee700e3abcd78b548d720ef9d27891/flatpak/org.quelea.Quelea.metainfo.xml
-        sha256: 64590be1b315f9d84beaa461b2f6cda242ea2a01eb62e18d4078745f900973eb 
+        url: https://raw.githubusercontent.com/quelea-projection/Quelea/b8219e44af6c2bdca240d45e12b05cfaaaf8a92d/flatpak/org.quelea.Quelea.metainfo.xml
+        sha256: 49d3be4b7baae66391405b6f24ea4018090c18e6544bfc43356e38a281f242cc
         
       - type: file
         url: https://raw.githubusercontent.com/quelea-projection/Quelea/5d299d3658b38bc311e9e92e893c36cf7d797cf2/flatpak/org.quelea.Quelea.desktop
